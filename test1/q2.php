@@ -75,3 +75,23 @@ echo $output;
 
 
 
+
+
+
+<?php
+
+// Array of animal names
+$animalNames = array("Lion", "Elephant", "Giraffe", "Tiger", "Monkey", "Penguin", "Kangaroo", "Dolphin");
+
+// Displaying three animal names using a loop
+for ($i = 0; $i < 3; $i++) {
+    echo $animalNames[$i] . "<br>";
+}
+
+?>
+
+
+
+
+
+
