@@ -56,4 +56,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <!-- cokies  -->
 
 
+function processInput($booleanValue, $stringValue, $intValue) {
+    if ($booleanValue) {
+        return "The boolean is true. String: $stringValue, Integer: $intValue";
+    } else {
+        return "The boolean is false. String: $stringValue, Integer: $intValue";
+    }
+}
+
+// Example usage:
+$bool = true;
+$str = "Hello";
+$int = 42;
+
+$output = processInput($bool, $str, $int);
+echo $output;
+
+
+
 
